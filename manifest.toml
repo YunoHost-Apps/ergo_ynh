@@ -5,7 +5,7 @@ name = "Ergo"
 description.en = "Modern IRC server (daemon/ircd)"
 description.fr = "Serveur IRC moderne (démon/ircd)"
 
-version = "2.19.1~ynh1"
+version = "2.19.3~ynh1"
 
 maintainers = ["Navan Chauhan"]
 
@@ -77,12 +77,12 @@ ram.runtime = "50M"
 [resources]
     [resources.sources]
         [resources.sources.main]
-        arm64.url = "https://github.com/ergochat/ergo/releases/download/v2.19.1/ergo-2.19.1-linux-arm64.tar.gz"
-        arm64.sha256 = "3f68fee0ede09eeeb205a553fe9727b409c686752e1cc2fea34ae2f9d64517fb"
-        amd64.url = "https://github.com/ergochat/ergo/releases/download/v2.19.1/ergo-2.19.1-linux-x86_64.tar.gz"
-        amd64.sha256 = "c275f2de8e8eb074c38707136392290172400b5b78616cb9f660351527924b47"
-        armhf.url = "https://github.com/ergochat/ergo/releases/download/v2.19.1/ergo-2.19.1-linux-armv6.tar.gz"
-        armhf.sha256 = "eeef7f7a2174b43f237949dbc96c13042b9293b2a60fe0851d37e8bcea4f50cb"
+        arm64.url = "https://github.com/ergochat/ergo/releases/download/v2.19.3/ergo-2.19.3-linux-arm64.tar.gz"
+        arm64.sha256 = "a102a738a10434c5203ba1e88ab4856057e7aba638582992d7f0635f3035748d"
+        amd64.url = "https://github.com/ergochat/ergo/releases/download/v2.19.3/ergo-2.19.3-linux-x86_64.tar.gz"
+        amd64.sha256 = "097fc5f11cf6fe90c52dfc2a22fe5688a2889da8426f4bdfd35eeb2ba896580f"
+        armhf.url = "https://github.com/ergochat/ergo/releases/download/v2.19.3/ergo-2.19.3-linux-armv6.tar.gz"
+        armhf.sha256 = "b1c680cc566bd49a99b4eeb94c783f996f1e0642ed80c12f3fa64d3d144ed5c7"
 
         autoupdate.strategy = "latest_github_release"
         autoupdate.asset.arm64 = "^ergo-.*-linux-arm64.tar.gz"
