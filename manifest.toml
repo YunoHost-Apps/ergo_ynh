@@ -5,7 +5,7 @@ name = "Ergo"
 description.en = "Modern IRC server (daemon/ircd)"
 description.fr = "Serveur IRC moderne (démon/ircd)"
 
-version = "2.19.0~ynh1"
+version = "2.19.3~ynh1"
 
 maintainers = ["Navan Chauhan"]
 
@@ -18,7 +18,7 @@ userdoc = "https://github.com/ergochat/ergo/blob/stable/docs/USERGUIDE.md"
 code = "https://github.com/ergochat/ergo"
 
 [integration]
-yunohost = ">= 12.1.38"
+yunohost = ">= 12.1.40"
 helpers_version = "2.1"
 architectures = ["amd64", "arm64","armhf",]
 multi_instance = true
@@ -77,12 +77,12 @@ ram.runtime = "50M"
 [resources]
     [resources.sources]
         [resources.sources.main]
-        arm64.url = "https://github.com/ergochat/ergo/releases/download/v2.19.0/ergo-2.19.0-linux-arm64.tar.gz"
-        arm64.sha256 = "eb79bae1d6738bb2e7167745ca08bfa360de95e63c268a8ca823e96bf4b3a4ed"
-        amd64.url = "https://github.com/ergochat/ergo/releases/download/v2.19.0/ergo-2.19.0-linux-x86_64.tar.gz"
-        amd64.sha256 = "743e1aea89f34352a825510729716b00422069a79a58142748d3d04eedb19006"
-        armhf.url = "https://github.com/ergochat/ergo/releases/download/v2.19.0/ergo-2.19.0-linux-armv6.tar.gz"
-        armhf.sha256 = "70eb14860ecf1745fab70755b42e97f65fbde0610f7e324dd4e6e4476305e3b4"
+        arm64.url = "https://github.com/ergochat/ergo/releases/download/v2.19.3/ergo-2.19.3-linux-arm64.tar.gz"
+        arm64.sha256 = "a102a738a10434c5203ba1e88ab4856057e7aba638582992d7f0635f3035748d"
+        amd64.url = "https://github.com/ergochat/ergo/releases/download/v2.19.3/ergo-2.19.3-linux-x86_64.tar.gz"
+        amd64.sha256 = "097fc5f11cf6fe90c52dfc2a22fe5688a2889da8426f4bdfd35eeb2ba896580f"
+        armhf.url = "https://github.com/ergochat/ergo/releases/download/v2.19.3/ergo-2.19.3-linux-armv6.tar.gz"
+        armhf.sha256 = "b1c680cc566bd49a99b4eeb94c783f996f1e0642ed80c12f3fa64d3d144ed5c7"
 
         autoupdate.strategy = "latest_github_release"
         autoupdate.asset.arm64 = "^ergo-.*-linux-arm64.tar.gz"
